@@ -1,0 +1,17 @@
+{
+  "name": "silentmode-file-transfer",
+  "version": "1.0.0",
+  "description": "Server-initiated file download from NAT-isolated on-premise clients",
+  "type": "module",
+  "scripts": {
+    "generate:file": "node scripts/generate-file.js",
+    "start:server": "node server/src/index.js",
+    "start:client": "node client/src/agent.js",
+    "download": "node cli/download.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "ws": "^8.21.1"
+  },
+  "license": "MIT"
+}
